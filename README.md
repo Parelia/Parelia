@@ -1,7 +1,6 @@
 - 👋 Hi, I’m @Parelia
 - 👀 I’m interested in game programming, AI and robotics
-- 🌱 I’m studying for a Master Degree in Computer Engineering at Università degli Studi di Padova
-- 💞️ I’m looking to collaborate with Elon Musk, that bot deserves an update...
+- 🌱 I’m studying for a Master Degree in Computer Engineering at Università degli Studi di Padova.
 - 📫 How to reach me: eliparu02@gmail.com
 
 <!---
