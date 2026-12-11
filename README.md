@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Parelia
-- 👀 I’m interested in game programming, AI and robotics
-- 🌱 I’m studying for a Master Degree in Computer Engineering at Università degli Studi di Padova.
+- 👀 I’m interested in game programming,AR, AI and robotics
+- 🌱 I completed a Master's Degree in Computer Engineering, AI and Robotics,at the University of Padua.
 - 📫 How to reach me: eliparu02@gmail.com
 
 <!---
